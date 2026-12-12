@@ -45,6 +45,8 @@ A heavy chat gets light again when you fold it: Claude squeezes it into a short 
 
 Get it here: https://vivastory4.gumroad.com/l/context-fold-kit?utm_source=github-readme
 
+**Want every Pro tool?** [Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle) puts all 16 in one bundle for $49, one payment.
+
 ## Good to know
 
 - **It needs Python 3.9 or newer.** Python is a free program many tools use. Your agent checks if you have it. If you don't, it asks first and then helps you install it.
