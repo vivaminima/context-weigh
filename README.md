@@ -6,6 +6,8 @@ Replies are slower than last week. Your usage runs out before the day does. You 
 
 Context Weigh shows you the number. It is free.
 
+**Want more?** [Context Fold Kit](https://vivastory4.gumroad.com/l/context-fold-kit?utm_source=github-readme&utm_campaign=context-weigh) is the careful way to fold a heavy chat, $12 one-time. Or get [all 16 Pro tools for $49](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle), one payment.
+
 <img src="docs/weigh-output.png" width="760" alt="Context Weigh answering 'How heavy is this chat?' on one of our own work chats: about 273,000 tokens re-read per reply, verdict HEAVY">
 
 *Real output on one of our own work chats. It was re-reading about 273,000 tokens on every reply.*
